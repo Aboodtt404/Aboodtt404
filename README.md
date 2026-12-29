@@ -13,7 +13,7 @@ Built **Menese Agent** — an autonomous multi-agent LLM system for DeFi portfol
 
 Sole maintainer of `@menese_protocol/menese-protocol` and `@menese_protocol/mcp-server` — npm packages exposing the protocol to Claude Code, Claude Desktop, and Cursor via MCP.
 
-B.Sc. Computer Science, Misr International University (GPA 3.5). Graduation project: **MotionLab**, a markerless video-to-3D motion-capture pipeline (MediaPipe → PyTorch lifting → BVH → Three.js/Blender).
+B.Sc. Computer Science, Misr International University. Graduation project: **MotionLab**, a markerless video-to-3D motion-capture pipeline (MediaPipe → PyTorch lifting → BVH → Three.js/Blender).
 
 Reach me: [abdelrahmansat2003@gmail.com](mailto:abdelrahmansat2003@gmail.com)
 
